@@ -1,11 +1,13 @@
-# Lab 1 - Well-Equipped
+# Lab 1 - Well-Equipped 1/17/19
 
 # By: Cameron Magolan, Kayla Danicki, & Truc Nguyen
+
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+Lab one's goal is to familiarize ourselves with the lab and demonstrate proper use of electronic testing equipment. We started out with four resistors and four capacitors. We were to determine the value of the resistors and capacitors based off of their codes and compare those values to the values we read using various multimeters. All values measured were within the tolerances. We then used the DC Power Supply to measure how closely the output voltages matched the set voltages. It appeared that voltage two was slightly higher than voltage one most of the time. However, the measured values were no more than 0.2 volts away from the desired set voltage. Lastly, we attached the function generator to the bread board and created a 2kHz sine wave. We used five different methods to find the amplitude and frequency of the wave. All the methods were fairly even when finding the frequency of the waves, but the multimeters read a much lower value for the amplitudes than the other 3 methods. 
+
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
+
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
@@ -14,11 +16,15 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 3. This is step 3.
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
+
 # Test Procedures
 How did you test the system to get your results
+
 # Test Results
 What are your results?
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
