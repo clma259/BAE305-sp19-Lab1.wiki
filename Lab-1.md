@@ -3,10 +3,21 @@
 # By: Cameron Magolan, Kayla Danicki, & Truc Nguyen
 
 # Summary
-Lab one's goal is to familiarize ourselves with the lab and demonstrate proper use of electronic testing equipment. We started out with four resistors and four capacitors. We were to determine the value of the resistors and capacitors based off of their codes and compare those values to the values we read using various multimeters. All values measured were within the tolerances. We then used the DC Power Supply to measure how closely the output voltages matched the set voltages. It appeared that voltage two was slightly higher than voltage one most of the time. However, the measured values were no more than 0.2 volts away from the desired set voltage. Lastly, we attached the function generator to the bread board and created a 2kHz sine wave. We used five different methods to find the amplitude and frequency of the wave. All the methods were fairly even when finding the frequency of the waves, but the multimeters read a much lower value for the amplitudes than the other 3 methods. 
+Lab one's goal is to familiarize ourselves with the lab and demonstrate proper use of electronic testing equipment. We started out with four resistors and four capacitors. We were to determine the value of the resistors and capacitors based off of their codes and compare those values to the values we read using various multimeters. All values measured were within the tolerances. We then used the DC Power Supply to measure how closely the output voltages matched the set voltages. It appeared that voltage two was slightly higher than voltage one most of the time. However, the measured values were no more than 0.2 volts away from the desired set voltage. Lastly, we attached the function generator to the bread board and created a 2kHz sine wave. We used five different methods to find the amplitude and frequency of the wave. All of the methods were fairly even when finding the frequency of the waves, but the multimeters read a much lower value for the amplitudes than the other 3 methods. 
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+-Resistors 
+  -270k ohm +/- 5%
+  -82 ohm +/- 5%
+  -4.7M ohm +/- 5%
+  -1.2k ohm +/- 5%
+-Capacitors
+  -103K
+  -105Z
+  -10uF 50V
+  -100uF 50V
+-Wires
+-Alligator Clips
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
