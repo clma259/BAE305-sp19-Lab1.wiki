@@ -41,7 +41,8 @@ I am now including an image as an example:
 How did you test the system to get your results
 
 # Test Results
-
+![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
+![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C2.png)
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
