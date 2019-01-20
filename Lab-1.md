@@ -41,7 +41,7 @@ I am now including an image as an example:
 How did you test the system to get your results
 
 # Test Results
-
+![](https://docs.google.com/spreadsheets/d/1OlsSJz6yA0q0UzC51f7VN7M104NizKEzf8Y6ZKRr0dE/edit#gid=0.png)
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
