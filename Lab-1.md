@@ -60,7 +60,12 @@ I am now including an image as an example:
 12. Turn the knob to +5.0V, then use the Fluke DMM to measure the actual output voltage. Record the measured value, and compare the measured voltage and expected one.
 13. Prepare a Function Generator (FG), proto board, oscilloscope, and some electrolytic cable. Follow the instruction from T.A. to reproduce a circuit diagram that connect all those equipments. 
 14. Set the FG to produce a 2 kHz since wave. Turn on the oscilloscope to observe the wave.
-15. Measure the amplitude and 
+15. Measure the amplitude and frequency of the wave 5 different ways:
+* "Counting squares" on the oscilloscope screen
+* Using the movable cursors on the oscilloscope
+* Using the measurement features of the oscilloscope
+* Generic DMM
+* Fluke DMM
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
