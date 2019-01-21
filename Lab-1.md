@@ -54,7 +54,9 @@ I am now including an image as an example:
 * Electrolytic capacitor 2: 100 uF 50V
 7. By using Fluke Digital DMM and Dedicated Capacitance Meter, actual capacitance value of each capacitor were measured and recorded. 
 8. Compare the measured values and expected values, and answer the question: Do the instruments agree with each other and with the expected value?
-9. Grab a D.C. Power Supply and get familiar with it, then grab some electrolytic cables. At V1 and V2 knob, set up the output of +1.5V, 
+9. Grab a D.C. Power Supply and power it on. At V1 knob, set up the voltage to +1.5V, +7.0V, and +12.0V, then use the Fluke DMM to measure the actual output voltage of each setting, respectively.
+10. Repeat step 9 for V2 knob.
+11. 
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
