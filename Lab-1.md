@@ -38,7 +38,7 @@ I am now including an image as an example:
 7. Proto board
 
 # Test Procedures
-**Part 1: **Measure and verify the resistance of various resistors.
+**Part 1:**Measure and verify the resistance of various resistors.
 1. Four random resistors are given.
 2. Based on four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor is determined and recorded.
 * Resistor: red purple yellow gold: 270k ohm +/- 5%
@@ -47,7 +47,7 @@ I am now including an image as an example:
 * Resistor: brown red red gold: 1.2k ohm +/- 5%
 3. By using Fluke Digital Multimeters (DMM) and Generic DMM, actual resistance value of each resistors were measured and recorded. 
 4. Two tables of expected resistance and actual resistance are compared to check whether the actual values fall within allowable values.
-**Part 2:** Measure and verify the capacitance of various capacitors
+**Part 2:**Measure and verify the capacitance of various capacitors
 5. Four capacitors, which consist of two ceramic capacitors and two electrolytic capacitors, are given.
 6. Based on characters code on each capacitor and the Capacitors values table (retrieved from http://music-electronics-forum.com/attachments/31376d1415574411-capacitorscheatsheet), the value of each capacitor is determined and recorded.
 * Ceramic capacitor 1: 103K: 0.01 uF +/- 10%
