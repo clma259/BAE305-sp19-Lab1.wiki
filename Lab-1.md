@@ -3,7 +3,7 @@
 # By: Cameron Magolan, Kayla Danicki, & Truc Nguyen
 
 # Summary
-The first lab's goal is to familiarize ourselves with the lab and demonstrate proper use of electronic testing equipment. We started out with four resistors and four capacitors. We were to determine the value of the resistors and capacitors based off of their codes and compare those values to the actual values we read using various multi-meters. All values measured were within the tolerances. We then used the DC Power Supply to measure how closely the output voltages matched the set voltages. It appeared that voltage two was slightly higher than voltage one most of the time. However, the measured values were no more than 0.2 volts away from the desired set voltage. Lastly, we attached the function generator to the breadboard and created a 2kHz sine wave. We used five different methods to find the amplitude and frequency of the wave. All of the methods were fairly even when finding the frequency of the waves, but the multi-meters read a much lower value for the amplitudes than the other 3 methods. 
+The first lab's goal is to familiarize ourselves with the lab and demonstrate proper use of electronic testing equipment. We started out with four resistors and four capacitors. We were to determine the value of the resistors and capacitors based off of their codes and compare those values to the actual values we read using various multimeters. All values measured were within the tolerances. We then used the DC Power Supply to measure how closely the output voltages matched the set voltages. It appeared that voltage two was slightly higher than voltage one most of the time. However, the measured values were no more than 0.2 volts away from the desired set voltage. Lastly, we attached the function generator to the proto board and created a 2kHz sine wave. We used five different methods to find the amplitude and frequency of the wave. All of the methods were fairly even when finding the frequency of the waves, but the multimeters read a much lower value for the amplitudes than the other 3 methods. 
 
 # Materials
 1. Resistors 
@@ -35,10 +35,26 @@ I am now including an image as an example:
 4. DC Power Supply
 5. Function Generator
 6. Oscilloscope
-7. Breadboard
+7. Proto board
 
 # Test Procedures
-
+1. Four random resistors are given.
+2. Based on four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor is determined and recorded.
+* Resistor: red purple yellow gold: 270k ohm +/- 5%
+* Resistor: grey red black gold: 82 ohm +/- 5%
+* Resistor: yellow purple green gold: 4.7M ohm +/- 5%
+* Resistor: brown red red gold: 1.2k ohm +/- 5%
+3. By using Fluke Digital Multimeters (DMM) and Generic DMM, actual resistance value of each resistors were measured and recorded. 
+4. Two tables of expected resistance and actual resistance are compared to check whether the actual values fall within allowable values.
+5. Four capacitors, which consist of two ceramic capacitors and two electrolytic capacitors, are given.
+6. Based on characters code on each capacitor and the Capacitors values table (retrieved from http://music-electronics-forum.com/attachments/31376d1415574411-capacitorscheatsheet), the value of each capacitor is determined and recorded.
+* Ceramic capacitor 1: 103K: 0.01 uF +/- 10%
+* Ceramic capacitor 2: 105Z: 1 uF +80%, -20%
+* Electrolytic capacitor 1: 10 uF 50V
+* Electrolytic capacitor 2: 100 uF 50V
+7. By using Fluke Digital DMM and Dedicated Capacitance Meter, actual capacitance value of each capacitor were measured and recorded. 
+8. Compare the measured values and expected values, and answer the question: Do the instruments agree with each other and with the expected value?
+9. Grab a D.C. Power Supply and get familiar with it, then grab some electrolytic cables. At V1 and V2 knob, set up the output of +1.5V, 
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
@@ -46,3 +62,4 @@ I am now including an image as an example:
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+***
