@@ -73,5 +73,5 @@ I am now including an image as an example:
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-During this lab, we did not make any design decisions that had an impact on the results. In order to complete this lab, we followed the instructions given and the procedures listed above. For each section, we recorded what was required and ended up with the 
+During this lab, we did not make any design decisions that had an impact on the results. In order to complete this lab, we followed the instructions given and the procedures listed above. For each section, we recorded what was required and ended up with the measured values of the resistors, capacitors, and 
 ***
