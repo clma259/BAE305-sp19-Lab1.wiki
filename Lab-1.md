@@ -32,6 +32,7 @@ See Testing Procedures below.
 7. Proto board
 
 # Test Procedures
+* Objective 1 Procedures
 1. Four random resistors were given, each with a different resistance value.
 2. Based on the four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor was determined and recorded below. 
 * Resistor: red purple yellow gold: 270k ohm +/- 5%
@@ -61,12 +62,17 @@ See Testing Procedures below.
 * Using the measurement features of the oscilloscope: Which is a method where the oscilloscope calculated the measured values without human input. 
 * Generic DMM: Which is a method previously described and completed via a Generic digital multimeter.
 * Fluke DMM: Which is the same as the Generic DMM but is completed via a Fluke digital multimeter. 
+17. After the steps above were completed, objective 1 was met. 
+*Objective 2 Procedures
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C2.png)
 
 # Discussion
-Through the completion of this lab, there were no design decisions that impacted the results. This is because the decisions made were followed via the instructions provided.
+Through the completion of this lab, there were no design decisions that impacted the results. This is because the decisions made were followed via the instructions provided. However, while completing the lab, various questions were asked. These questions include:
+* Q1: Do the instruments agree with each other and with the expected value?
+* Q2: Do the instruments agree with each other?
+*Q3: Do the instruments agree?
 
 ***
