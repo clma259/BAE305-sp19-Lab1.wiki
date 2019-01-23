@@ -67,6 +67,6 @@ See Testing Procedures below.
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C2.png)
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Through the completion of this lab, there were no design decisions that impacted the results. This is because the decisions made were followed via the instructions provided.
 
 ***
