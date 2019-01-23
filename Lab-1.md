@@ -64,6 +64,9 @@ See Testing Procedures below.
 * Fluke DMM: Which is the same as the Generic DMM but is completed via a Fluke digital multimeter. 
 17. After the steps above were completed, objective 1 was met. 
 *Objective 2 Procedures
+1. To meet the objective of familiarizing ourselves with GitHub, a link was provided and a tutorial was completed. 
+2. After completion of the tutorial, we verified that the repositories and the tutorial were complete. 
+3. We then created a repository for this lab which was used to set up this Wiki and completed the lab report. 
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
@@ -71,8 +74,13 @@ See Testing Procedures below.
 
 # Discussion
 Through the completion of this lab, there were no design decisions that impacted the results. This is because the decisions made were followed via the instructions provided. However, while completing the lab, various questions were asked. These questions include:
-* Q1: Do the instruments agree with each other and with the expected value?
-* Q2: Do the instruments agree with each other?
-*Q3: Do the instruments agree?
+* Q1: Do the instruments agree with each other and with the expected value? (The Resistors)
+* Q2: Do the instruments agree with each other? (The Capacitors)
+*Q3: Do the instruments agree? (The Function Generator and the methods used)
+
+The answers to these questions are:
+*Q1: Yes, all of the resistors' actual readings did agree with the expected value range.
+*Q2: 
+
 
 ***
