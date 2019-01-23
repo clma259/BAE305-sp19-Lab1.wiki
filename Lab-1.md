@@ -38,16 +38,16 @@ I am now including an image as an example:
 7. Proto board
 
 # Test Procedures
-1. Four random resistors are given.
-2. Based on four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor is determined and recorded.
+1. Four random resistors were given, each with a different resistance value.
+2. Based on the four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor was determined and recorded below.
 * Resistor: red purple yellow gold: 270k ohm +/- 5%
 * Resistor: grey red black gold: 82 ohm +/- 5%
 * Resistor: yellow purple green gold: 4.7M ohm +/- 5%
 * Resistor: brown red red gold: 1.2k ohm +/- 5%
-3. By using Fluke Digital Multimeters (DMM) and Generic DMM, actual resistance value of each resistors were measured and recorded. 
-4. Two tables of expected resistance and actual resistance are compared to check whether the actual values fall within allowable values.
-5. Four capacitors, which consist of two ceramic capacitors and two electrolytic capacitors, are given.
-6. Based on characters code on each capacitor and the Capacitors values table (retrieved from http://music-electronics-forum.com/attachments/31376d1415574411-capacitorscheatsheet), the value of each capacitor is determined and recorded.
+3. By using the Fluke Digital Multimeters (DMM) and the Generic DMM, the actual resistance value of each resistor was measured and recorded. 
+4. The two tables of expected resistance and actual resistance recorded were then used to compare and check whether the actual values fall within allowable values (which they were).
+5. After completion of measuring the four resistors, four capacitors, which consisted of two ceramic capacitors and two electrolytic capacitors, were given.
+6. Based on characters code written on each capacitor and the capacitors' values table (retrieved from http://music-electronics-forum.com/attachments/31376d1415574411-capacitorscheatsheet), the value of each capacitor was determined and recorded.
 * Ceramic capacitor 1: 103K: 0.01 uF +/- 10%
 * Ceramic capacitor 2: 105Z: 1 uF +80%, -20%
 * Electrolytic capacitor 1: 10 uF 50V
