@@ -20,13 +20,7 @@ The first lab's goal is to familiarize ourselves with the lab and demonstrate pr
 4. Alligator Clips
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+See Testing Procedures below. 
 
 # Test Equipment
 1. Fluke Digital Multimeter 
@@ -39,33 +33,34 @@ I am now including an image as an example:
 
 # Test Procedures
 1. Four random resistors were given, each with a different resistance value.
-2. Based on the four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor was determined and recorded below.
+2. Based on the four colored bands on each resistor and the Resistor Color Code table (retrieved from http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes), the value of each resistor was determined and recorded below. 
 * Resistor: red purple yellow gold: 270k ohm +/- 5%
 * Resistor: grey red black gold: 82 ohm +/- 5%
 * Resistor: yellow purple green gold: 4.7M ohm +/- 5%
 * Resistor: brown red red gold: 1.2k ohm +/- 5%
-3. By using the Fluke Digital Multimeters (DMM) and the Generic DMM, the actual resistance value of each resistor was measured and recorded. 
-4. The two tables of expected resistance and actual resistance recorded were then used to compare and check whether the actual values fall within allowable values (which they were).
+3. By using the Fluke Digital Multimeters (DMM) and the Generic DMM, the actual resistance value of each resistor was measured and recorded. To test the resistances of the resistors, alligator clamps on the Digital Multimeter were clamped to each side of the resistor while the Digital Multimeter was turned to resistance and the value was read off the screen. 
+4. The two tables of expected resistance and actual resistance recorded were created, then used to compare and check whether the actual values fall within allowable values (which they were).
 5. After completion of measuring the four resistors, four capacitors, which consisted of two ceramic capacitors and two electrolytic capacitors, were given.
 6. Based on characters code written on each capacitor and the capacitors' values table (retrieved from http://music-electronics-forum.com/attachments/31376d1415574411-capacitorscheatsheet), the value of each capacitor was determined and recorded.
 * Ceramic capacitor 1: 103K: 0.01 uF +/- 10%
 * Ceramic capacitor 2: 105Z: 1 uF +80%, -20%
 * Electrolytic capacitor 1: 10 uF 50V
 * Electrolytic capacitor 2: 100 uF 50V
-7. By using Fluke Digital DMM and Dedicated Capacitance Meter, actual capacitance value of each capacitor were measured and recorded. 
-8. Compare the measured values and expected values.
-9. Grab a D.C. Power Supply and power it on. At V1 knob, set up the voltage to +1.5V, +7.0V, and +12.0V, then use the Fluke DMM to measure the actual output voltage of each setting, respectively.
-10. Compare the measured voltages and expected values.
-11. Repeat step 9 and step 10 for V2 knob.
-12. Turn the knob to +5.0V, then use the Fluke DMM to measure the actual output voltage. Record the measured value, and compare the measured voltage and expected one.
-13. Prepare a Function Generator (FG), proto board, oscilloscope, and some electrolytic cable. Follow the instruction from T.A. to reproduce a circuit diagram that connect all those equipments. 
-14. Set the FG to produce a 2 kHz since wave. Turn on the oscilloscope to observe the wave.
-15. Measure the amplitude and frequency of the wave 5 different ways:
-* "Counting squares" on the oscilloscope screen
-* Using the movable cursors on the oscilloscope
-* Using the measurement features of the oscilloscope
-* Generic DMM
-* Fluke DMM
+7. By using Fluke Digital DMM and Dedicated Capacitance Meter, actual capacitance value of each capacitor were measured and recorded. This measurement was conducted via alligator clamps as previously described but the DMM was set to capacitance. 
+8. After collecting the measured values and expected values, these values were compared to see whether or not the capacitance was within the expected range.
+9. Once the resistors and capacitors were measured, a D.C. Power Supply was retrieved and power was turned on. At the V1 and the V2 knob, the voltage of each was initially set to +1.5V. At this voltage, the Fluke DMM was used to measure and record the actual output voltage of each setting, respectively.
+10. Repeat this procedure for +7.0V and +12.0V.
+11. Then the measured voltages and expected values were compared.
+12. After completing the V1 and V2 knob settings, turn the +5V output knob was set to +5.0 and a Fluke DMM was used to measure and record the actual output voltage. 
+13. This value was then compared to the expected one.
+14. From the instructions from the TA, a Function Generator (FG), Proto Board, Oscilloscope, and some electrolytic cable was used to reproduce a circuit diagram.  
+15. Once the system is set up, the FG  was set to produce a 2 kHz sine wave and the oscilloscope was turned on to observe the wave.
+16. The amplitude (voltage) and frequency (hertz) of the wave was then measured 5 different ways:
+* "Counting squares" on the oscilloscope screen: Which is a method where each square was equally spaced and the number of squares each wave took were counted and then multiplied together to get the observed values. 
+* Using the movable cursors on the oscilloscope: Which is a method that utilizes the oscilloscope itself to get the measured values via human input of two cursors. 
+* Using the measurement features of the oscilloscope: Which is a method where the oscilloscope calculated the measured values without human input. 
+* Generic DMM: Which is a method previously described and completed via a Generic digital multimeter.
+* Fluke DMM: Which is the same as the Generic DMM but is completed via a Fluke digital multimeter. 
 
 # Test Results
 ![](https://raw.githubusercontent.com/clma259/BAE305-sp19-Lab1/master/BAE%20305%20lab%201%2C1.png)
