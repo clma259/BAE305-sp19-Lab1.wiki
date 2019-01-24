@@ -83,5 +83,7 @@ The answers to these questions are:
 *Q2: Through the utilization of the DC Power Supply, the results conclude that the instruments agree. This is because the measured voltages were within tolerance of the expected voltages. 
 *Q3: With the use of the five methods described in the Testing Procedures Section and the function generator setup, it can be determined that the instruments agree with each other. This is because all of the measured amplitudes(V) were within 1 Volt.     
 
+Therefore, with completion of this lab, we completed objective 1 which was to use the lab equipment to measure and verify equipment, component, and circuit values. Additionally, we explored github to learn how to write and submit lab assignments.  
+
 
 ***
