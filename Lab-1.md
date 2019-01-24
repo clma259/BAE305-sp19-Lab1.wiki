@@ -76,7 +76,7 @@ See Testing Procedures below.
 Through the completion of this lab, there were no design decisions that impacted the results. This is because the decisions made were followed via the instructions provided. However, while completing the lab, various questions were asked. These questions include:
 * Q1: Do the instruments agree with each other and with the expected value? (The Resistors and Capacitors)
 * Q2: Do the instruments agree with each other? (DC Power Supply)
-*Q3: Do the instruments agree? (The Function Generator and the methods used)
+* Q3: Do the instruments agree? (The Function Generator and the methods used)
 
 The answers to these questions are:
 * Q1: Yes, all of the resistors' actual readings did agree with the expected value range. For the two ceramic capacitors, we could find the tolerances and with the tolerances, the instruments agree with each other. However, with the electrolytic capacitors, we could not find the tolerances. Therefore, we cannot determine if the instruments agree but if some assumptions about the tolerances were made, we could conclude that the instruments do agree. 
