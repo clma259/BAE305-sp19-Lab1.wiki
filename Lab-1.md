@@ -79,9 +79,9 @@ Through the completion of this lab, there were no design decisions that impacted
 *Q3: Do the instruments agree? (The Function Generator and the methods used)
 
 The answers to these questions are:
-*Q1: Yes, all of the resistors' actual readings did agree with the expected value range. For the two ceramic capacitors, we could find the tolerances and with the tolerances, the instruments agree with each other. However, with the electrolytic capacitors, we could not find the tolerances. Therefore, we cannot determine if the instruments agree but if some assumptions about the tolerances were made, we could conclude that the instruments do agree. 
-*Q2: Through the utilization of the DC Power Supply, the results conclude that the instruments agree. This is because the measured voltages were within tolerance of the expected voltages. 
-*Q3: With the use of the five methods described in the Testing Procedures Section and the function generator setup, it can be determined that the instruments agree with each other. This is because all of the measured amplitudes(V) were within 1 Volt.     
+* Q1: Yes, all of the resistors' actual readings did agree with the expected value range. For the two ceramic capacitors, we could find the tolerances and with the tolerances, the instruments agree with each other. However, with the electrolytic capacitors, we could not find the tolerances. Therefore, we cannot determine if the instruments agree but if some assumptions about the tolerances were made, we could conclude that the instruments do agree. 
+* Q2: Through the utilization of the DC Power Supply, the results conclude that the instruments agree. This is because the measured voltages were within tolerance of the expected voltages. 
+* Q3: With the use of the five methods described in the Testing Procedures Section and the function generator setup, it can be determined that the instruments agree with each other. This is because all of the measured amplitudes(V) were within 1 Volt.     
 
 Therefore, with completion of this lab, we completed objective 1 which was to use the lab equipment to measure and verify equipment, component, and circuit values. Additionally, we explored github to learn how to write and submit lab assignments.  
 
